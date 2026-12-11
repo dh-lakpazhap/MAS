@@ -1,0 +1,68 @@
+{
+  "studies": {
+    "attia2019": {
+      "pmid": "31378392",
+      "doi": "10.1016/S0140-6736(19)31721-0",
+      "year": 2019,
+      "metrics": {
+        "auc": {
+          "row": "A1",
+          "value": 0.87,
+          "unit": "AUC",
+          "dataset": "одна ЭКГ, тестовый набор"
+        },
+        "specificity": {
+          "row": "A2",
+          "value": 79.5,
+          "unit": "%",
+          "dataset": "одна ЭКГ, тестовый набор"
+        },
+        "patients": {
+          "row": "A3",
+          "value": 180922,
+          "unit": "пациентов",
+          "dataset": "всё исследование"
+        }
+      }
+    },
+    "gruwez2023": {
+      "pmid": "37354171",
+      "doi": "10.1016/j.jacep.2023.04.008",
+      "year": 2023,
+      "metrics": {
+        "auc": {"row": "G1", "value": 0.87, "unit": "AUC", "dataset": "первая ЭКГ пациента, тестовый набор"}
+      }
+    },
+    "cai2020": {
+      "pmid": "31778896",
+      "doi": "10.1016/j.compbiomed.2019.103378",
+      "year": 2020,
+      "metrics": {
+        "accuracy": {
+          "row": "C1",
+          "value": 99.35,
+          "unit": "%",
+          "dataset": "тестовый набор"
+        },
+        "sensitivity": {
+          "row": "C2",
+          "value": 99.19,
+          "unit": "%",
+          "dataset": "тестовый набор"
+        },
+        "specificity": {
+          "row": "C3",
+          "value": 99.44,
+          "unit": "%",
+          "dataset": "тестовый набор"
+        },
+        "test_ecgs": {
+          "row": "C4",
+          "value": 3312,
+          "unit": "записей ЭКГ",
+          "dataset": "тестовый набор"
+        }
+      }
+    }
+  }
+}

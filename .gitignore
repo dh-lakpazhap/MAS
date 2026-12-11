@@ -13,3 +13,7 @@ __pycache__/
 *.pyc
 main.log
 history.json
+final_chat/data/chroma/
+final_chat/data/vectors.sqlite3
+final_chat/data/trace.jsonl
+final_chat/data/uploaded_docs.json
